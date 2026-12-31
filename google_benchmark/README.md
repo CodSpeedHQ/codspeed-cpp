@@ -9,6 +9,14 @@ Google benchmark compatibility layer for CodSpeed
 
 </div>
 
+## Instruments
+
+`codspeed-google-benchmark` supports three CodSpeed instruments (configured with `-DCODSPEED_MODE=simulation`, `-DCODSPEED_MODE=walltime`, or `-DCODSPEED_MODE=memory`):
+
+- **[CPU Simulation](https://codspeed.io/docs/instruments/cpu)**: deterministic, low-variance measurements for CPU-bound code on standard CI runners.
+- **[Walltime](https://codspeed.io/docs/instruments/walltime)**: real elapsed wall-clock time on bare-metal [Macro Runners](https://codspeed.io/docs/features/macro-runners), covering I/O, database queries, network calls, and multithreading.
+- **[Memory](https://codspeed.io/docs/instruments/memory)**: native heap allocation counts and peak RSS tracking.
+
 ## Installation
 
 The recommended way to use CodSpeed's `google_benchmark` is through `cmake`. Add
@@ -103,4 +111,4 @@ $ ./my-bench
 
 - Declaring benches within anonymous namespaces
 
-For more information, please checkout the [codspeed documentation](https://docs.codspeed.io/benchmarks/cpp)
+For more information, please checkout the [codspeed documentation](https://codspeed.io/docs/benchmarks/cpp)
